@@ -50,7 +50,8 @@ The project involves exploring, cleaning, validating, and analyzing retail data 
 4. Data Validation
 5. SQL Data Analysis
 6. Power BI Dashboard Development
-7. Business Insights and Documentation
+7. Business Insights and Recommendations
+8. Project Documentation
 
 ## 🧹 6. Data Cleaning & Validation
 
@@ -101,7 +102,36 @@ The project provides insights into:
 - Product returns and inventory availability.
 - Budget and expense performance.
 
-## 📁 10. Repository Structure
+## 💼 10. Business Recommendations & Actionable Insights
+
+Based on the analysis of NovaMart retail data, the following business recommendations were identified:
+
+### 1. Inventory Management
+- Monitor inventory levels regularly to avoid stock-out situations.
+- Maintain sufficient stock for high-demand products.
+- Improve inventory planning based on sales trends.
+
+### 2. Customer Retention
+- Introduce loyalty programs and special offers to encourage repeat purchases.
+- Focus on retaining existing customers.
+- Develop targeted marketing strategies for different customer segments.
+
+### 3. Return Reduction
+- Improve product quality checks and packaging.
+- Monitor products with higher return rates.
+- Identify the major reasons behind product returns.
+
+### 4. Expense Control
+- Monitor actual expenses against allocated budgets.
+- Investigate significant budget variances.
+- Identify opportunities to reduce unnecessary operational costs.
+
+### 5. Sales Improvement
+- Focus on high-performing products and stores.
+- Analyze sales trends to identify growth opportunities.
+- Use sales insights to improve business strategies.
+
+## 📁 11. Repository Structure
 
 ```text
 NovaMart-Retail-Analytics/
@@ -118,11 +148,11 @@ NovaMart-Retail-Analytics/
 └── NovaMart_Retail_Analytics_Documentation.pdf
 ```
 
-## 👩‍💻 11. Project Outcome
+## 👩‍💻 12. Project Outcome
 
 This project demonstrates practical skills in SQL Server, data cleaning, data validation, business analysis, and Power BI dashboard development.
 
-It showcases an end-to-end approach to transforming raw retail data into meaningful business insights.
+It showcases the ability to transform raw retail data into meaningful business insights and actionable recommendations to support data-driven business decisions.
 
 ---
 
