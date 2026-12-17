@@ -128,9 +128,9 @@ Based on the analysis of NovaMart retail data, the following business recommenda
 
 ## 📁 11. Project Resources
 
-- **SQL Scripts:**[View SQL Scripts](sql-scripts/)
-- **Power BI Dashboard:**[View Dashboard](power-bi-dashboard/)
-- **Project Documentation: **[View Project Documentation (PDF)](docs/NovaMart%20Retail%20Analytics%20Documentation.pdf)
+- SQL Scripts:**[View SQL Scripts](sql-scripts/)
+- Power BI Dashboard:**[View Dashboard](power-bi-dashboard/)
+- Project Documentation: **[View Project Documentation (PDF)](docs/NovaMart%20Retail%20Analytics%20Documentation.pdf)
 ## 👩‍💻 12. Project Outcome
 
 This project demonstrates practical skills in SQL Server, data cleaning, data validation, business analysis, and Power BI dashboard development.
