@@ -29,7 +29,15 @@ The project involves exploring, cleaning, validating, and analyzing retail data 
 | 📑 Microsoft Excel | Data handling and inspection |
 | 📝 Microsoft Word | Project documentation |
 
-## 🔄 4. Project Workflow
+## 📂 4. Project Files
+
+The project files are organized into separate folders for easy navigation.
+
+- SQL Scripts
+- Power BI Dashboard
+- Project Documentation
+
+## 🔄 5. Project Workflow
 
 1. Database Setup
 2. Data Exploration
@@ -40,7 +48,7 @@ The project involves exploring, cleaning, validating, and analyzing retail data 
 7. Business Insights and Recommendations
 8. Project Documentation
 
-## 🧹 5. Data Cleaning & Validation
+## 🧹 6. Data Cleaning & Validation
 
 Data cleaning and validation were performed using SQL Server.
 
@@ -52,7 +60,7 @@ Key activities included:
 - Validating important columns.
 - Checking data accuracy and consistency.
 
-## 📈 6. SQL Data Analysis
+## 📈 7. SQL Data Analysis
 
 SQL was used to perform:
 
@@ -65,7 +73,7 @@ SQL was used to perform:
 - Inventory analysis.
 - Budget versus actual expense analysis.
 
-## 📊 7. Power BI Dashboard
+## 📊 8. Power BI Dashboard
 
 An interactive Power BI dashboard was developed to present key business performance indicators and insights.
 
@@ -78,7 +86,7 @@ The dashboard covers:
 - Inventory Analysis
 - Budget and Expense Analysis
 
-## 💡 8. Key Business Insights
+## 💡 9. Key Business Insights
 
 The project provides insights into:
 
@@ -89,7 +97,7 @@ The project provides insights into:
 - Product returns and inventory availability.
 - Budget and expense performance.
 
-## 💼 9. Business Recommendations & Actionable Insights
+## 💼 10. Business Recommendations & Actionable Insights
 
 Based on the analysis of NovaMart retail data, the following business recommendations were identified:
 
@@ -118,36 +126,11 @@ Based on the analysis of NovaMart retail data, the following business recommenda
 - Analyze sales trends to identify growth opportunities.
 - Use sales insights to improve business strategies.
 
-## 📁 10. Repository Structure
+## 📁 11. Project Resources
 
-```text
-NovaMart-Retail-Analytics/
-│
-├── README.md
-│
-├── sql-scripts/
-│   ├── README.md
-│   ├── Database_Setup.sql
-│   ├── Data_Exploration.sql
-│   ├── Data_Cleaning.sql
-│   ├── Data_Quality_Validation.sql
-│   └── Sales_Business_Analysis.sql
-│
-├── power-bi-dashboard/
-│   ├── README.md
-│   ├── NovaMart_Retail_Business_Analytics.pbix
-│   └── NovaMart_Retail_Business_Analytics.pdf
-│
-└── docs/
-    ├── README.md
-    └── NovaMart_Retail_Analytics_Documentation.pdf
-```
-
-## 📚 11. Project Documentation & Resources
-
-- **SQL Scripts:**[Explore SQL Scripts](sql-scripts/)
-- **Power BI Dashboard:**[View Dashboard Files](power-bi-dashboard/)
-- **Final Project Documentation: **[View Project Documentation (PDF)](docs/NovaMart%20Retail%20Analytics%20Documentation.pdf)**
+- **SQL Scripts:**[View SQL Scripts](sql-scripts/)
+- **Power BI Dashboard:**[View Dashboard](power-bi-dashboard/)
+- **Project Documentation: **[View Project Documentation (PDF)](docs/NovaMart%20Retail%20Analytics%20Documentation.pdf)
 ## 👩‍💻 12. Project Outcome
 
 This project demonstrates practical skills in SQL Server, data cleaning, data validation, business analysis, and Power BI dashboard development.
@@ -156,4 +139,4 @@ It showcases the ability to transform raw retail data into meaningful business i
 
 ---
 
-⭐ **Thank you for visiting my project repository!**
+⭐ Thank you for visiting my project!
