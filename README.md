@@ -147,7 +147,7 @@ NovaMart-Retail-Analytics/
 
 - **SQL Scripts:** [Explore SQL Scripts](sql-scripts/)
 - **Power BI Dashboard:** [View Dashboard Files](power-bi-dashboard/)
-- **Final Project Documentation:** [View Documentation](docs/NovaMart_Retail_Analytics_Documentation.pdf)
+- **Final Project Documentation:** [View Documentation](docs/NovaMart Retail Analytics Documentation.pdf)
 
 ## 👩‍💻 12. Project Outcome
 
