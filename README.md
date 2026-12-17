@@ -145,10 +145,9 @@ NovaMart-Retail-Analytics/
 
 ## 📚 11. Project Documentation & Resources
 
-- **SQL Scripts:** [Explore SQL Scripts](sql-scripts/)
-- **Power BI Dashboard:** [View Dashboard Files](power-bi-dashboard/)
-- **Final Project Documentation:** [View Documentation](docs/NovaMart Retail Analytics Documentation.pdf)
-
+- **SQL Scripts:**[Explore SQL Scripts](sql-scripts/)
+- **Power BI Dashboard:**[View Dashboard Files](power-bi-dashboard/)
+- **Final Project Documentation: **[View Project Documentation (PDF)](docs/NovaMart%20Retail%20Analytics%20Documentation.pdf)**
 ## 👩‍💻 12. Project Outcome
 
 This project demonstrates practical skills in SQL Server, data cleaning, data validation, business analysis, and Power BI dashboard development.
